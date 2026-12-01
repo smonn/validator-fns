@@ -188,8 +188,8 @@ importers:
         specifier: 4.10.2
         version: 4.10.2
       fta-cli:
-        specifier: 3.0.1
-        version: 3.0.1
+        specifier: 3.1.0
+        version: 3.1.0
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -1735,8 +1735,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  fta-cli@3.0.1:
-    resolution: {integrity: sha512-Nm03+vurWkzWj/SEiOof+8zDAbp/0+gDttW5+gIVe4Qxg4uOTlQm+IbHyXM+QptCfywj0/h4U37NsnybaG9z6Q==}
+  fta-cli@3.1.0:
+    resolution: {integrity: sha512-l1BUxXSW+oq/uOY9/8aQNW8aNwnywFpnAgB7vW2c2SLJ54DoDgxPy/3gm0yb1Lkm7KZKv/v6GCKJuGJC3JioRw==}
     hasBin: true
 
   function-bind@1.1.2:
@@ -2852,7 +2852,7 @@ snapshots:
       cjs-module-lexer: 1.4.3
       fflate: 0.8.3
       lru-cache: 11.5.3
-      semver: 7.6.2
+      semver: 7.8.5
       typescript: 5.6.1-rc
       validate-npm-package-name: 5.0.1
 
@@ -4201,7 +4201,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  fta-cli@3.0.1: {}
+  fta-cli@3.1.0: {}
 
   function-bind@1.1.2: {}
 
