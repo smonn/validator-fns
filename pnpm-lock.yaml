@@ -212,8 +212,8 @@ importers:
         specifier: 0.3.25
         version: 0.3.25
       rev-dep:
-        specifier: 3.2.1
-        version: 3.2.1
+        specifier: 3.4.0
+        version: 3.4.0
       tsdown:
         specifier: 0.23.1
         version: 0.23.1(@arethetypeswrong/core@0.18.5)(publint@0.3.25)(typescript@7.0.2)
@@ -984,32 +984,32 @@ packages:
   '@quansync/fs@1.1.0':
     resolution: {integrity: sha512-qAPG/t3HqML1TlN7sY/pTbEjzFVAKsMjNNMGheyDosro+kT4iw2KCUoHcVdmliwWjorm4elZbgNQyU2eD97eDg==}
 
-  '@rev-dep/darwin-arm64@3.2.1':
-    resolution: {integrity: sha512-TdYwy5Kf66WYE/xDgP2qDr1+hHgLnqWlN4KB+uT6uqg3x+15X6BKB66sfVcGDq4WU/wZt8BUjJ2mq+QJp3lNYA==}
+  '@rev-dep/darwin-arm64@3.4.0':
+    resolution: {integrity: sha512-bffYRvXKGTCFAn21Mb7ATmHjE4jM4kkOkZ4YtZREcnhM71m+NYNA3lsa3bdLsT9jUaNh+uQs3nrK8AQjEfIkUA==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [darwin]
 
-  '@rev-dep/darwin-x64@3.2.1':
-    resolution: {integrity: sha512-WXgIbZ+h8iNiixfLwI/MaCqc4VUiu47ml4gbm1/grawp28eqc2JY7C+u25Awv5stDfzwBWKgeE6Ct0qlandQrA==}
+  '@rev-dep/darwin-x64@3.4.0':
+    resolution: {integrity: sha512-8zoT23Fgdm34R3600O0RWy/ns8kfyAzAwCwSMhMmWP2X5/+/rWowzSnAf3lFsGmLEM1sC3EpLGnuUD/dL8hfMQ==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [darwin]
 
-  '@rev-dep/linux-arm64@3.2.1':
-    resolution: {integrity: sha512-zijYa1LA5QqHujCahthwoVIEwh6pnsk/kq4H2AP1ruV3gOE18NhQAbJSIa6FyAvMF0M8AhJcEOb+2jIUBZojXg==}
+  '@rev-dep/linux-arm64@3.4.0':
+    resolution: {integrity: sha512-5FxmKC8mqk5Xbd/HhJ+6ALxnHPhErmvFpV/y/xNYLaGsHSDP4fihIRg9LanL+7ySWnBBG4z1VOPvMlcZ5rnHdg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
 
-  '@rev-dep/linux-x64@3.2.1':
-    resolution: {integrity: sha512-2TxSWU43Pr1cMi0ddY5Pz/PXOWtCSUcVLdOwdJLKKXbMyMeaMKiddfKAhIv3HY2jAR5WoewWVXjBIm94FdU6Cw==}
+  '@rev-dep/linux-x64@3.4.0':
+    resolution: {integrity: sha512-2sF4G4XJWHRxCJHVNyXyCLy4s7Z5ZJqtnTVryjAxX2LpTRMuA96fc51vx3yxyDTX9b4KU1Lw2HQBmAas39M+MA==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
 
-  '@rev-dep/win32-x64@3.2.1':
-    resolution: {integrity: sha512-egvyavFq0zMD7BP4Ch2TSMNQlQwYqDGwIlU5pmjwHrErjlRCi54GO1t1fmNfqHOL0FcsuJpzXLaAf76zElZ43g==}
+  '@rev-dep/win32-x64@3.4.0':
+    resolution: {integrity: sha512-xQESdLdtwt31JfSdrtDJaiuMi3tk/NROZcuC7iFQV05+KXW4vQcqF6EqN/pLdkKVUuEeLcZV1O+dV9dz4FaNiA==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
@@ -2324,8 +2324,8 @@ packages:
     resolution: {integrity: sha512-oKWePCxqpd6FlLvGV1VU0x7bkPmmCNolxzjMf4NczoDnQcIWrAF+cPtZn5i6n+RfD2d9i0tzpKnG6Yk168yIyw==}
     hasBin: true
 
-  rev-dep@3.2.1:
-    resolution: {integrity: sha512-r0IlTddnpyD1onb58BuO64syyIAo+dLLftnFQOsI1wGEmQT+U6whjBmL+aEP/+rnyLpf2FtfVG9LVjlfvj1OlQ==}
+  rev-dep@3.4.0:
+    resolution: {integrity: sha512-N/imnPKHoHJwcKX44rDSLutwJBV6tHeR72uKXOtT8xKb/O7oxefVG6hTiRmVIwQJCl9fwqauwhzOjcEOp6dC3g==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2852,7 +2852,7 @@ snapshots:
       cjs-module-lexer: 1.4.3
       fflate: 0.8.3
       lru-cache: 11.5.3
-      semver: 7.6.2
+      semver: 7.8.5
       typescript: 5.6.1-rc
       validate-npm-package-name: 5.0.1
 
@@ -3530,19 +3530,19 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  '@rev-dep/darwin-arm64@3.2.1':
+  '@rev-dep/darwin-arm64@3.4.0':
     optional: true
 
-  '@rev-dep/darwin-x64@3.2.1':
+  '@rev-dep/darwin-x64@3.4.0':
     optional: true
 
-  '@rev-dep/linux-arm64@3.2.1':
+  '@rev-dep/linux-arm64@3.4.0':
     optional: true
 
-  '@rev-dep/linux-x64@3.2.1':
+  '@rev-dep/linux-x64@3.4.0':
     optional: true
 
-  '@rev-dep/win32-x64@3.2.1':
+  '@rev-dep/win32-x64@3.4.0':
     optional: true
 
   '@rolldown/binding-android-arm-eabi@1.2.14':
@@ -4748,13 +4748,13 @@ snapshots:
       path-parse: 1.0.7
       supports-preserve-symlinks-flag: 1.0.0
 
-  rev-dep@3.2.1:
+  rev-dep@3.4.0:
     optionalDependencies:
-      '@rev-dep/darwin-arm64': 3.2.1
-      '@rev-dep/darwin-x64': 3.2.1
-      '@rev-dep/linux-arm64': 3.2.1
-      '@rev-dep/linux-x64': 3.2.1
-      '@rev-dep/win32-x64': 3.2.1
+      '@rev-dep/darwin-arm64': 3.4.0
+      '@rev-dep/darwin-x64': 3.4.0
+      '@rev-dep/linux-arm64': 3.4.0
+      '@rev-dep/linux-x64': 3.4.0
+      '@rev-dep/win32-x64': 3.4.0
 
   rolldown-plugin-dts@0.28.8(rolldown@1.2.14)(typescript@7.0.2):
     dependencies:
