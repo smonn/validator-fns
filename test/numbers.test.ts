@@ -116,6 +116,14 @@ test('max', async () => {
 
 test('integer', async () => {
   const validate = integer('integer');
+  assert.deepEqual(await validate(Number.POSITIVE_INFINITY), {
+    state: 'invalid',
+    value: Number.POSITIVE_INFINITY,
+    message: 'integer',
+    isValid: false,
+    field: undefined,
+    errors: undefined,
+  });
   assert.deepEqual(await validate(Number.NaN), {
     state: 'invalid',
     value: Number.NaN,
@@ -249,6 +257,18 @@ test('rounding', async () => {
 
   assert.deepEqual(await nearest(0.9), {
     value: 1,
+    isValid: true,
+    state: 'valid',
+    field: undefined,
+  });
+  assert.deepEqual(await nearest(1.2), {
+    value: 1,
+    isValid: true,
+    state: 'valid',
+    field: undefined,
+  });
+  assert.deepEqual(await nearest(null), {
+    value: null,
     isValid: true,
     state: 'valid',
     field: undefined,
